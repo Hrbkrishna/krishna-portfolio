@@ -134,7 +134,7 @@ export default function App() {
 
       <section className="stats-strip">
         <div><Code2/><strong>3+</strong><span>Years Experience</span></div>
-        <div><Layers/><strong>6+</strong><span>Selected Projects</span></div>
+        <div><Layers/><strong>25+</strong><span>Selected Projects</span></div>
         <div><BriefcaseBusiness/><strong>3</strong><span>Work Experiences</span></div>
         <div><Globe2/><strong>100%</strong><span>Responsive Mindset</span></div>
       </section>
